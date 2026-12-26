@@ -2,6 +2,8 @@
 
 一款专为中国人日常下厨与健康饮食打造的**全品类菜谱库与一周饮食规划应用**，一套代码同时支持 **网页版（PWA 手机桌面应用）** 与 **安卓原生 App（Capacitor APK）**。
 
+📥 **安卓安装包下载**：[v1.0.0 Debug APK](https://github.com/asoming/recipe-planner-app/releases/download/v1.0.0/shiguang-recipe-v1.0-debug.apk)（Android 5.1+，下载后传到手机安装即可）
+
 ---
 
 ## ✨ 已实现的全部核心功能
