@@ -1,0 +1,17 @@
+{
+  "name": "食光周记 - 菜谱与一周饮食规划",
+  "short_name": "食光周记",
+  "description": "九大菜系72道实物图食谱、12套一周菜谱规划（含OES低/中/高速减脂方案）、一键随机与买菜清单",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#ea580c",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

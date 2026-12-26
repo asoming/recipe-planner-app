@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Local tooling / workspace data
+.workbuddy/
+*.apk
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
